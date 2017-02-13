@@ -1,7 +1,7 @@
 # Installing a CM File icon for Seti Icon Theme
 First make sure you have the Seti icon theme selected `F1 -> Preferences: File Icon Theme` and pick Seti
 
-Grab the icon file from [here](http://www.google.com)[PH] and put it in `C:\Program Files (x86)\Microsoft VS Code\resources\app\extensions\theme-seti\icons` (or similar path depending on where you installed VSCode)
+Grab the icon file from [here](http://docura.io/images/cmIcon.png) and put it in `C:\Program Files (x86)\Microsoft VS Code\resources\app\extensions\theme-seti\icons` (or similar path depending on where you installed VSCode)
 
 Edit the `vs-seti-icon-theme.json` in the same folder and make the following 2 changes:
 
